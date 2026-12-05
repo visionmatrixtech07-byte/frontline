@@ -49,3 +49,12 @@ footer img{height:150px;width:auto;background:#fff;border-radius:50%;margin-bott
 .hero .bg{background-size:100% auto;background-repeat:no-repeat;background-position:center bottom}
 .hero:after{background:linear-gradient(180deg,#0B1F4B 0,rgba(11,31,75,.94) calc(100% - 66vw),rgba(11,31,75,0) calc(100% - 40vw))}
 .hero .w{padding:48px 0 calc(46vw + 28px)}.hero h1{font-size:clamp(2rem,9vw,2.6rem)}.hero p{font-size:1rem}}
+
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}.chips a{padding:9px 20px;border:1.5px solid var(--navy);border-radius:99px;text-decoration:none;color:var(--navy);font-weight:500}.chips a:hover{background:var(--navy);color:#fff}
+.alb{margin-bottom:56px;scroll-margin-top:110px}.ah{display:flex;align-items:baseline;gap:14px;margin-bottom:16px;border-bottom:2px solid var(--gold);padding-bottom:8px}.ah h2{margin:0}.ah span{color:#5b6580;font-size:.92rem}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.ph-i{padding:0;border:0;background:var(--mist);border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3;display:block}.ph-i img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.ph-i:hover img{transform:scale(1.06)}.ph-i:focus-visible{outline:3px solid var(--gold)}
+#lb{position:fixed;inset:0;background:rgba(6,16,40,.94);display:none;align-items:center;justify-content:center;z-index:200;padding:16px}#lb.on{display:flex;animation:fi .25s}
+#lb figure{margin:0;max-width:min(1100px,86vw);text-align:center}#lb figure img{max-width:100%;max-height:80vh;border-radius:10px;object-fit:contain}#lb figcaption{color:#e6ecfb;margin-top:12px;font-size:.95rem}
+#lb button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:1.8rem;cursor:pointer;line-height:1}#lb button:hover{background:var(--gold);color:var(--navy)}
+#lb .lx{top:16px;right:16px}#lb .lp{left:14px;top:50%}#lb .ln{right:14px;top:50%}
+@media(max-width:700px){.pg{grid-template-columns:repeat(2,1fr);gap:8px}#lb .lp,#lb .ln{top:auto;bottom:18px}#lb figure{max-width:96vw}#lb figure img{max-height:70vh}}
